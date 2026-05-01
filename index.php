@@ -1,0 +1,4 @@
+<?php
+ //rutas de enlace 
+  
+?>
